@@ -401,4 +401,4 @@
 | 11-26 | Voronoi Diagram Construction (Fortune's Sweep-Line) | 计算几何, Voronoi图, Fortune扫描线算法, 海滩线, 断点事件, Delaunay对偶, 单元面积蒙特卡洛验证, 最近站点像素分类, 欧拉公式验证 | voronoi_output.ppm | published |
 | 11-27 | Ordered Dithering (Bayer Matrix) | 图像处理/数字半调, Bayer有序抖动矩阵, 阈值量化, 1/2/4位调色板, 朴素量化对比, 色阶数/MSE/PSNR/梯度平滑度量化验证 | published |
 | 11-28 | View Frustum Culling (Plane Extraction + AABB/Sphere Tests) | 游戏开发/实时渲染, 视锥体剔除, 6平面提取, AABB/球体-平面判定, 视图矩阵, 暴力分类基准对比, 剔除正确性/加速比量化验证 | published |
-| 11-29 | Hough Transform Line Detection | 计算机视觉, Hough变换, 极坐标参数空间, 累加器投票, 峰值检测, 直线拟合, 与已知几何真值对比量化验证 | hough_output.ppm | dev-done |
+| 11-29 | Hough Transform Line Detection | 计算机视觉, Hough变换, 极坐标参数空间, 累加器投票, 峰值检测, 直线拟合, 与已知几何真值对比量化验证 | hough_output.ppm | verified |
