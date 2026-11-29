@@ -1,0 +1,5 @@
+[ExactCover#1] DLX solutions = 1 | brute-force = 1 | MATCH | nodeOps=9
+[ExactCover#2] DLX solutions = 4 | brute-force = 4 | MATCH | nodeOps=13
+[Sudoku#1] solutions=1 | solved=yes | valid=yes | nodeOps=324
+[Sudoku#2] solutions=1 | solved=yes | valid=yes | nodeOps=324
+[Sudoku#3-contradiction] solutions=0 | solved=no (expected)
