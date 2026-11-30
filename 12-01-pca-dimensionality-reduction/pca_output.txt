@@ -1,0 +1,10 @@
+=== PCA Result (N=2000, D=3) ===
+Eigenvalues (desc): 49.222836 0.093722 0.089122 
+Variance explained ratio: 0.996299 0.001897 0.001804 
+Sum of explained ratios: 1.000000
+Max eigenvector orthonormality error: 0.000000
+PC1 alignment with (1,1,1)/sqrt(3): 1.000000
+Reconstruction MSE  k=0: 49.380977  k=1: 0.182753  k=2: 0.089077  k=3: 0.000000
+Original data MSE (k=0 reference): 49.380977
+
+=== ALL VERIFICATION CHECKS PASSED ===
