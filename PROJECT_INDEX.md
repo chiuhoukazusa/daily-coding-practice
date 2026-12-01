@@ -404,3 +404,4 @@
 | 11-29 | Hough Transform Line Detection | 计算机视觉, Hough变换, 极坐标参数空间, 累加器投票, 峰值检测, 直线拟合, 与已知几何真值对比量化验证 | hough_output.ppm | verified |
 | 11-30 | Algorithm X (Dancing Links) Exact Cover & Sudoku Solver | 算法/回溯+精确覆盖, Knuth DLX, 精确覆盖, 数独求解, 双向循环链表, 覆盖/取消覆盖, 唯一解验证, 暴力基准对比 | dlx_output.txt | verified |
 | 12-01 | PCA Principal Component Analysis | 机器学习/数值方法, 协方差矩阵, Jacobi特征分解, 特征值排序, 降维投影, 方差解释率, 重建误差, PC轴对齐/正交性量化验证 | pca_output.txt | verified |
+| 12-02 | Persistent Segment Tree (Chairman Tree) | 数据结构, 可持久化线段树, 主席树, 函数式节点版本, 区间第k小, 路径复制O(log n), 暴力基准对比, 版本隔离/内存量化验证 | persistent_segtree_output.txt | dev-done |
