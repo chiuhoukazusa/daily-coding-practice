@@ -405,3 +405,4 @@
 | 11-30 | Algorithm X (Dancing Links) Exact Cover & Sudoku Solver | 算法/回溯+精确覆盖, Knuth DLX, 精确覆盖, 数独求解, 双向循环链表, 覆盖/取消覆盖, 唯一解验证, 暴力基准对比 | dlx_output.txt | verified |
 | 12-01 | PCA Principal Component Analysis | 机器学习/数值方法, 协方差矩阵, Jacobi特征分解, 特征值排序, 降维投影, 方差解释率, 重建误差, PC轴对齐/正交性量化验证 | pca_output.txt | verified |
 | 12-02 | Persistent Segment Tree (Chairman Tree) | 数据结构, 可持久化线段树, 主席树, 函数式节点版本, 区间第k小, 路径复制O(log n), 暴力基准对比, 版本隔离/内存量化验证 | persistent_segtree_output.txt | verified |
+| 12-03 | Median Cut Color Quantization | 图像处理/颜色量化, 中值切割, 八叉树分区, 调色板生成, 像素聚类, 量化误差MSE/PSNR, 调色板利用率/色彩数量化验证 | median_cut_output.ppm | dev-done |
