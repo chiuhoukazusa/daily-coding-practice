@@ -407,4 +407,4 @@
 | 12-02 | Persistent Segment Tree (Chairman Tree) | 数据结构, 可持久化线段树, 主席树, 函数式节点版本, 区间第k小, 路径复制O(log n), 暴力基准对比, 版本隔离/内存量化验证 | persistent_segtree_output.txt | verified |
 | 12-03 | Median Cut Color Quantization | 图像处理/颜色量化, 中值切割, 八叉树分区, 调色板生成, 像素聚类, 量化误差MSE/PSNR, 调色板利用率/色彩数量化验证 | median_cut_output.ppm | verified |
 | 12-04 | Poisson Disk Sampling (Bridson's Algorithm) | 程序化生成/采样, 蓝噪声采样, Bridson算法, 泊松盘, 最小距离约束, 活跃链表+随机邻域, 暴力拒绝采样对比, 最小距离/密度均匀性/无重叠量化验证 | published |
-| 12-05 | Gouraud Shading (Per-Vertex Interpolation) | 图形学, Gouraud着色, 逐顶点插值, Flat对比, 镜面高光平滑度量化验证 | gouraud_output.ppm | dev-done |
+| 12-05 | Gouraud Shading (Per-Vertex Interpolation) | 图形学, Gouraud着色, 逐顶点插值, Flat对比, 镜面高光平滑度量化验证 | gouraud_output.ppm | verified |
