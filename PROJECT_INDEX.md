@@ -409,3 +409,4 @@
 | 12-04 | Poisson Disk Sampling (Bridson's Algorithm) | 程序化生成/采样, 蓝噪声采样, Bridson算法, 泊松盘, 最小距离约束, 活跃链表+随机邻域, 暴力拒绝采样对比, 最小距离/密度均匀性/无重叠量化验证 | published |
 | 12-05 | Gouraud Shading (Per-Vertex Interpolation) | 图形学, Gouraud着色, 逐顶点插值, Flat对比, 镜面高光平滑度量化验证 | gouraud_output.ppm | published |
 | 12-06 | Stable Fluids Smoke Simulation (Eulerian Navier-Stokes) | 图形学/物理模拟, 欧拉网格法, Jos Stam稳定流, 平流(半拉格朗日), 压力投影(雅可比迭代), 旋度力, 散度约束, 密度/动量守恒, 散度≈0量化验证, PPM可视化 | published |
+| 12-07 | Multiple Importance Sampling (MIS) | 蒙特卡洛渲染, 多重重要性采样, 平衡启发式, BRDF采样vs光源采样, 方差对比, 收敛性量化验证 | mis_output.png | in-progress |
